@@ -8,3 +8,8 @@ venv/
 data/external/
 .DS_Store
 Thumbs.db
+*.pyc
+build-rt/
+build/
+*.dll
+*.exe
