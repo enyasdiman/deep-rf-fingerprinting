@@ -1,0 +1,497 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 20000000.0,
+    "core:version": "1.0.0",
+    "core:description": "Open-Source Raw I/Q RF Fingerprinting Dataset (SigMF)",
+    "core:license": "MIT"
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 2450000000.0
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 0,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 256,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 512,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 768,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 1024,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 1280,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 1536,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 1792,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 2048,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 2304,
+      "core:sample_count": 256,
+      "core:label": "SDR-01 (USRP-A1)",
+      "rff:emitter_id": 0
+    },
+    {
+      "core:sample_start": 2560,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 2816,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 3072,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 3328,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 3584,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 3840,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 4096,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 4352,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 4608,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 4864,
+      "core:sample_count": 256,
+      "core:label": "SDR-02 (USRP-A2)",
+      "rff:emitter_id": 1
+    },
+    {
+      "core:sample_start": 5120,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 5376,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 5632,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 5888,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 6144,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 6400,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 6656,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 6912,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 7168,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 7424,
+      "core:sample_count": 256,
+      "core:label": "SDR-03 (Pluto-B1)",
+      "rff:emitter_id": 2
+    },
+    {
+      "core:sample_start": 7680,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 7936,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 8192,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 8448,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 8704,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 8960,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 9216,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 9472,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 9728,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 9984,
+      "core:sample_count": 256,
+      "core:label": "SDR-04 (Pluto-B2)",
+      "rff:emitter_id": 3
+    },
+    {
+      "core:sample_start": 10240,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 10496,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 10752,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 11008,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 11264,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 11520,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 11776,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 12032,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 12288,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 12544,
+      "core:sample_count": 256,
+      "core:label": "SDR-05 (Blade-C1)",
+      "rff:emitter_id": 4
+    },
+    {
+      "core:sample_start": 12800,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 13056,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 13312,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 13568,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 13824,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 14080,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 14336,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 14592,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 14848,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 15104,
+      "core:sample_count": 256,
+      "core:label": "SDR-06 (Blade-C2)",
+      "rff:emitter_id": 5
+    },
+    {
+      "core:sample_start": 15360,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 15616,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 15872,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 16128,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 16384,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 16640,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 16896,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 17152,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 17408,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 17664,
+      "core:sample_count": 256,
+      "core:label": "SDR-07 (Lime-D1)",
+      "rff:emitter_id": 6
+    },
+    {
+      "core:sample_start": 17920,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 18176,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 18432,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 18688,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 18944,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 19200,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 19456,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 19712,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 19968,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    },
+    {
+      "core:sample_start": 20224,
+      "core:sample_count": 256,
+      "core:label": "SDR-08 (Lime-D2)",
+      "rff:emitter_id": 7
+    }
+  ]
+}
